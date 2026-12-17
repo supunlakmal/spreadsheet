@@ -1,1 +1,3 @@
 https://spreadsheetlive.netlify.app/
+https://spreadsheetlive.netlify.app/share-spreadsheet.html
+https://spreadsheetlive.netlify.app/spreadsheet-templates.html
