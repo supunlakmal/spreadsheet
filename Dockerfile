@@ -5,9 +5,11 @@ WORKDIR /app
 
 # Copy only the necessary files for serving
 COPY index.html styles.css script.js templates.json ./
+COPY lib/ ./lib/
 COPY modules/ ./modules/
 COPY demo/ ./demo/
-COPY favicon.png logo.png ./
+COPY favicon.ico favicon.png apple-touch-icon.png logo.png ./
+COPY robots.txt sitemap.xml sitemap.txt ./
 
 # Use a lightweight web server to serve static files
 FROM caddy:2-alpine
